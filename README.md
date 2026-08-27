@@ -63,8 +63,8 @@ Here's an example machine from AWS that works well: [https://instances.vantage.s
 
 ### Minimum software requirements
 
-- Red Hat OpenShift 4.16.24 or later
-- Red Hat OpenShift AI 3.4.0 or later
+- Red Hat OpenShift 4.22
+- Red Hat OpenShift AI 3.latest
 - Dependencies for Single-model server:
     - Red Hat OpenShift Service Mesh
     - Red Hat OpenShift Serverless
@@ -78,12 +78,12 @@ Here's an example machine from AWS that works well: [https://instances.vantage.s
 
 Follow the below steps to deploy and test the HR assistant.
 
-This example was tested on Red Hat OpenShift 4.21.8 & Red Hat OpenShift AI v3.4.0.
+This quickstart targets Red Hat OpenShift 4.22 and Red Hat OpenShift AI 3.latest.
 
 ### Clone
 
 ```
-git clone https://github.com/rh-ai-quickstart/llm-cpu-serving.git && \
+git clone https://github.com/rhpds/llm-cpu-serving.git && \
     cd llm-cpu-serving/  
 ```
 
