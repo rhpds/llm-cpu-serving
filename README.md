@@ -80,6 +80,19 @@ Follow the below steps to deploy and test the HR assistant.
 
 This quickstart targets Red Hat OpenShift 4.22 and Red Hat OpenShift AI 3.latest.
 
+### RHDP delivery profiles
+
+The standalone quickstart deploys its own CPU model server and AnythingLLM.
+The RHDP guided lab instead consumes a pre-provisioned MaaS model endpoint
+and tenant virtual key, then teaches the learner to connect AnythingLLM.
+Its Showroom and AgnosticV configuration own that guided path; installing
+this chart is not required for the MaaS exercise.
+
+RHDP tracking: [GPTEINFRA-17783](https://redhat.atlassian.net/browse/GPTEINFRA-17783)
+and [INTEL-46](https://redhat.atlassian.net/browse/INTEL-46).
+The chart includes the upstream AnythingLLM and Playground connection fixes
+through `rh-ai-quickstart/llm-cpu-serving@3c82804`.
+
 ### Clone
 
 ```
