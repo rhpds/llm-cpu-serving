@@ -63,8 +63,8 @@ Here's an example machine from AWS that works well: [https://instances.vantage.s
 
 ### Minimum software requirements
 
-- Red Hat OpenShift 4.16.24 or later
-- Red Hat OpenShift AI 3.4.0 or later
+- Red Hat OpenShift 4.22
+- Red Hat OpenShift AI 3.latest
 - Dependencies for Single-model server:
     - Red Hat OpenShift Service Mesh
     - Red Hat OpenShift Serverless
@@ -78,12 +78,25 @@ Here's an example machine from AWS that works well: [https://instances.vantage.s
 
 Follow the below steps to deploy and test the HR assistant.
 
-This example was tested on Red Hat OpenShift 4.21.8 & Red Hat OpenShift AI v3.4.0.
+This quickstart targets Red Hat OpenShift 4.22 and Red Hat OpenShift AI 3.latest.
+
+### RHDP delivery profiles
+
+The standalone quickstart deploys its own CPU model server and AnythingLLM.
+The RHDP guided lab instead consumes a pre-provisioned MaaS model endpoint
+and tenant virtual key, then teaches the learner to connect AnythingLLM.
+Its Showroom and AgnosticV configuration own that guided path; installing
+this chart is not required for the MaaS exercise.
+
+RHDP tracking: [GPTEINFRA-17783](https://redhat.atlassian.net/browse/GPTEINFRA-17783)
+and [INTEL-46](https://redhat.atlassian.net/browse/INTEL-46).
+The chart includes the upstream AnythingLLM and Playground connection fixes
+through `rh-ai-quickstart/llm-cpu-serving@3c82804`.
 
 ### Clone
 
 ```
-git clone https://github.com/rh-ai-quickstart/llm-cpu-serving.git && \
+git clone https://github.com/rhpds/llm-cpu-serving.git && \
     cd llm-cpu-serving/  
 ```
 
